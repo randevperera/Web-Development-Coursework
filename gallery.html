@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en"> <!--Use this template for each of your pages-->
+<head>
+    <link rel="stylesheet" href="../Coursework/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+    
+    .column {
+        float: left;
+        width: 40%;
+        padding: 5px;
+        display: grid;
+        place-items: center;
+    }
+    
+    .row::after {
+        content: "";
+        clear: both;
+    }
+
+    figcaption{
+        font-style: oblique;
+        font-weight: bolder;
+        font-size: large;
+        margin-top: 5px;
+    }
+    
+    #myImg {
+        border-radius: 5px;
+        cursor: pointer;
+        transition: 0.3s;
+        width: 400px;
+        height: 400px;
+        object-fit: cover;
+        align-items: center;
+    }
+    
+    #myImg:hover {
+        box-shadow: 0 10px 10px 0 rgba(0, 0, 0, 0.5), 0 10px 20px 0 rgba(0, 0, 0, 0.5);
+    }
+    
+    /* The Modal (background) */
+    .modal {
+        display: none; /* Hidden by default */
+        position: fixed; /* Stay in place */
+        z-index: 1; /* Sit on top */
+        padding-top: 100px; /* Location of the box */
+        left: 0;
+        top: 0;
+        width: 100%; /* Full width */
+        height: 100%; /* Full height */
+        overflow: auto; /* Enable scroll if needed */
+        background-color: rgb(0,0,0); /* Fallback color */
+        background-color: rgba(0,0,0,0.9); /* Black w/ opacity */
+    }
+    
+    /* Modal Content (Image) */
+    .modal-content {
+        margin: auto;
+        display: block;
+        width: 100%;
+        max-width: 700px;
+    }
+    
+    /* Caption of Modal Image (Image Text) - Same Width as the Image */
+    #caption {
+        margin: auto;
+        display: block;
+        width: 80%;
+        max-width: 700px;
+        text-align: center;
+        color: #ccc;
+        padding: 10px 0;
+        height: 200px;
+        font-style: italic;
+        font-size: larger;
+    }
+    
+    /* Add Animation - Zoom in the Modal */
+    .modal-content, #caption {
+        animation-name: zoom;
+        animation-duration: 0.7s;
+    }
+    
+    @keyframes zoom {
+        from {transform:scale(0)}
+        to {transform:scale(1)}
+    }
+    
+    /* The Close Button */
+    .close {
+        position: absolute;
+        top: 15px;
+        right: 35px;
+        color: #f1f1f1;
+        font-size: 40px;
+        font-weight: bold;
+        transition: 0.5s;
+    }
+    
+    .close:hover,.close:focus {
+        color: #bbb;
+        text-decoration: none;
+        cursor: pointer;
+    }
+    
+    /* 100% Image Width on Smaller Screens */
+    @media only screen and (max-width: 700px){
+        .modal-content {
+            width: 100%;
+        }
+    }
+    
+    </style>
+    <title>Quality Education - Gallery</title>
+</head>
+<body>
+    <header>
+        <h1>Quality Education</h1>
+        <nav> <!--Link the pages using the file names-->
+            <ul>
+                <li><a href="../Coursework/home.html">Home</a></li>
+                <li class="active"><a href="../Coursework/gallery.html">Gallery</a></li>
+                <li><a href="../Coursework/AIS.html">SDG Action Impact Simulator</a></li>
+                <li><a href="../Coursework/Feedback.html">Call to Action</a></li>
+                <li><a href="../Coursework/Team.html">Team</a></li>
+                <li><a href="../Coursework/Profile.html">Profile</a></li>
+                <li><a href="../Coursework/Sitemap.html">Sitemap</a></li>
+            </ul>
+        </nav>
+    </header>
+    <br>
+    <main>
+        <div class="card1">
+            <header>
+                <h2>Gallery</h2>
+            </header>
+            <section>
+                <div class="row">
+                    <figure class="column">
+                        <img id="myImg" src="../Coursework/assets/gallery1.jpg" alt="We are committed to supporting the well-being of children, empowered by the need for quality education. We believe that every child deserves a safe, supportive environment where they can learn, grow, and reach their full potential."> <!-- Trigger the Modal -->
+                        <figcaption>Well-being of children</figcaption>
+                        <div id="myModal" class="modal"> <!-- The Modal -->
+                            <span class="close">&times;</span> <!-- The Close Button -->
+                            <img class="modal-content" id="img01"> <!-- Modal Content (The Image) -->
+                            <div id="caption">Children</div> <!-- Modal Caption (Image Text) -->
+                        </div>
+                    </figure>
+                    <figure class="column">
+                        <img id="myImg" src="../Coursework/assets/gallery2.jpg" alt="We are striving for equalization of access to resources, regardless of race, creed and gender.Our commitment is to create an environment where diversity is respected, talents are nurtured, and everyone is empowered.">
+                        <figcaption>Equal access to resources</figcaption>
+                        <div id="myModal" class="modal">
+                            <span class="close">&times;</span>
+                            <img class="modal-content" id="img02">
+                            <div id="caption">Header</div>
+                        </div>
+                    </figure>
+                    <figure class="column">
+                        <img id="myImg" src="../Coursework/assets/gallery3.jpg" alt="We are motivated to reducing poverty by increasing the level of education. Through education, we strive to break the cycle of poverty and empower future generations to secure better employment, make informed decisions, and build sustainable livelihoods.">
+                        <figcaption>Reduction of poverty</figcaption>
+                        <div id="myModal" class="modal">
+                            <span class="close">&times;</span>
+                            <img class="modal-content" id="img03">
+                            <div id="caption">Header</div>
+                        </div>
+                    </figure>
+                    <figure class="column">
+                        <img id="myImg" src="../Coursework/assets/gallery4.jpg" alt="Education is an essential means to raising awareness on climate change. By learning about sustainable practices, conservation, and responsible resource use, people become more aware of how their actions affect the environment.">
+                        <figcaption>Contribution to Climate Change</figcaption>
+                        <div id="myModal" class="modal">
+                            <span class="close">&times;</span>
+                            <img class="modal-content" id="img04">
+                            <div id="caption">Header</div>
+                        </div>
+                    </figure>
+                    <figure class="column">
+                        <img id="myImg" src="../Coursework/assets/gallery5.jpg" alt="By promoting quality education, we promote peace. When people are educated, they are better able to resolve conflicts peacefully, make responsible decisions, and contribute positively to society.">
+                        <figcaption>Contribution to peace</figcaption>
+                        <div id="myModal" class="modal">
+                            <span class="close">&times;</span>
+                            <img class="modal-content" id="img05">
+                            <div id="caption">Head</div>
+                        </div>
+                    </figure>
+                    <figure class="column">
+                        <img id="myImg" src="../Coursework/assets/gallery6.jpg" alt="">
+                        <figcaption>Women empowerment</figcaption>
+                        <div id="myModal" class="modal">
+                            <span class="close">&times;</span>
+                            <img class="modal-content" id="img05">
+                            <div id="caption">Head</div>
+                        </div>
+                    </figure>
+                </div>
+                <script>
+                // Get the modal
+                var modal = document.getElementById("myModal");
+                // Get the image and insert it inside the modal - use its "alt" text as a caption
+                var img = document.querySelectorAll("#myImg");
+                var modalImg = document.getElementById("img01");
+                var captionText = document.getElementById("caption");
+                img.forEach(img => {
+                img.onclick = function(){
+                    modal.style.display = "block";
+                    modalImg.src = this.src;
+                    captionText.innerHTML = this.alt;
+                }
+            });
+                // Get the <span> element that closes the modal
+                var span = document.getElementsByClassName("close")[0];
+                // When the user clicks on <span> (x), close the modal
+                span.onclick = function() {
+                    modal.style.display = "none";
+                }
+                </script>
+            </section>
+        </div>
+        <!--Add content here-->
+    </main>
+    <footer>
+        <nav>
+            <ul>
+                <li><a href="../Coursework/PageEditor.html">Page Editor: w212121</a></li> <!--Edit this per team member-->
+                <li><a href="../Coursework/Validation.html">Validation: w212121</a></li> <!--Edit this per team member-->
+                <li><a href="../Coursework/Compliance.html">Compliance and Accesibility statement</a></li>
+                <!--Add team member details after this list here-->
+            </ul>
+        </nav>
+    </footer>
+</body>
+</html>
