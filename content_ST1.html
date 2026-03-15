@@ -4,6 +4,84 @@
     <link rel="stylesheet" href="../Coursework/style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .image{
+            max-width: 40%;
+            margin:50px;
+            height: auto;
+            box-shadow: 0 0 0.6em #000000;
+            border-radius: 5px;
+        }
+
+        .wrapper{
+            display: flex;
+            align-items:flex-start;
+            gap: 0;
+        }
+
+        .sidebar{
+            height: calc(100vh-40px);
+            position: sticky;
+            top: 0px;
+            left: 0;
+            background-image: linear-gradient(
+                #bfdcf6,
+                #318def,
+                #0659b2
+            );
+            border-radius: 12px;
+            padding: 20px;
+            width: 250px;
+            flex-shrink: 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            border-right: 3px solid #2e7de1;
+        }
+
+        .sidebar ul{
+            font-size: 14px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .sidebar ul li{
+            margin-bottom: 12px;
+        }
+
+        .sidebar ul li a {
+            text-decoration: none;
+            color: #0b3a73;
+            font-size: 15px;
+            display: block;
+            padding: 8px 10px;
+            border-radius: 6px;
+            line-height: 1.4;
+            word-break: normal;
+            transition: all 0.3s ease;
+        }
+
+        .sidebar ul li a:hover {
+            background: #2e7de1;
+            color: white;
+            padding-left: 12px;
+        }
+
+        .top {
+            position: fixed;
+            bottom: 20px;
+            right: 30px;
+            z-index: 99;
+            background-color: #007bff;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 18px;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+    </style>
     <title>Quality Education - A path to a better world</title>
 </head>
 <body>
@@ -23,23 +101,80 @@
     </header>
     <br>
     <main>
-        <div class="card1">
+    <div class="wrapper">
+        <div class="sidebar">
+            <h4>Contents</h4>
+            <nav>
+                <ul>
+                    <li><a href="#introduction">Introduction</a></li>
+                    <li><a href="#importance">The Importance of Quality Education</a></li>
+                    <li><a href="#access">Equal Access to Education</a></li>
+                    <li><a href="#teachers">The Role of Teachers in Delivering Quality Education</a></li>
+                    <li><a href="#quality">The Impact of Education on Improving the Quality of Life</a></li>
+                    <li><a href="#lifelong">Lifelong Learning and Personal Development</a></li>
+                    <li><a href="#strong">Building Strong Education Systems</a></li>
+                    <li><a href="#conclusion">Conclusion</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="card1" style="margin-left:-3px;margin-top: -3px;">
             <header>
-                <h2>Quality Education - A path to a better world</h2>
+                <h2>Quality Education - A Path to a Better World</h2>
             </header>
             <section>
                 <h3 id="introduction">Introduction</h3>
+                <img src="../Coursework/assets/content1_introduction.jpg" alt="A Sticker of Quality Education" class="image" style="float:inline-end;">
                 <p>Quality education is one of the most powerful tools for transforming individuals, communities and different walks of life. It surpasses the extent of simple memorization and practical application. True education equips the learner with <strong>knowledge, critical thinking skills, creativity</strong> and the <strong>confidence</strong> needed to navigate the challenges of an exponentially developing world.</p>
                 <p>When education systems focus on quality instead of quantity, they empower learners to reach their full potential and contribute meaningfully to society. Globally, up to <strong>millions of children and young adults</strong> still lack the proper access to high-quality learning opportunities.</p>
                 <p>Improving education systems is therefore essential not only for <strong>personal development,</strong> but for <strong>economic growth, social stability and societal progress.</strong> It empowers individuals to pursue their goals and actively contribute to the well-being of their communities. Therefore, addressing the challenges faced in providing quality education plays a paramount role in ensuring that <strong>society is equitable and prosperous.</strong></p>
                 <hr>
                 <h3 id="importance">The Importance of Quality Education</h3>
+                <img src="../Coursework/assets/content1_importance.jpg" alt="Woman working on laptop with charts and graphs" class="image" style="float:inline-start;">
                 <p>Quality education provides the foundation for intellectual growth, personal empowerment and social advancement. When individuals receive high-quality education, they are equipped with the skills necessary to make informed decisions and participate meaningfully in society.</p>
                 <p>It also plays a critical role in promoting equality and social justice. By ensuring that all individuals have access to learning opportunities, education systems can help reduce intellectual and economic inequalities. People who are educated have a higher affinity towards understanding their rights, the rights of others and respecting human diversity.</p>
+                <p>Furthermore, quality education supports economic development. A skilled and knowledgeable workforce helps industries to thrive, creates more job opportunities and contributes to a healthier economical climate. Countries that invest in quality education often experience higher standards of living.</p>
+                <hr>
+                <h3 id="access">Equal Access to Education</h3>
+                <img src="../Coursework/assets/content1_access.jpg" alt="Group of children sitting together and smiling" class="image" style="float:inline-end;">
+                <p>One of the most important principles of quality education is <strong>equal access.</strong> Regardless of their economic background, social position and sexual orientation, <strong>every individual should have the opportunity to learn and develop their potential.</strong> Unfortunately, barriers such as <strong>poverty, discrimination, gender inequality</strong> and <strong>poor infrastructure</strong> plague equal access to education.</p>
+                <p>Ensuring equal access requires govenrmental bodies of authority to work together. This includes establishing more learning institutions, training instructors, providing learning materials and supporting those at various disadvantages. Special programs aligned with developing children and providing them with necessary support is another instrumental factor in ensuring quality education for impoverished children.</p>
+                <p>Inclusivity is also another important aspect of equal access. Children with disabilities or special learning needs should also be supported with the appropriate resources so that they too can participate in learning. Therefore, when education systems are inclusive and accessible, they provide a gateway for all individuals to contribute positively to society.</p>
+                <hr>
+                <h3 id="teachers">The Role of Teachers in Delivering Quality Education</h3>
+                <img src="../Coursework/assets/content1_teachers.jpg" alt="A lady teaching a group of students in a classroom" class="image" style="float:inline-start;">
+                <p>Teachers form the core of a successful education system. They guide students, inculcate curiosity and inspire them to reach their full potential. A passionate and dedicated teacher can transform the learning environment into an engaging and supportive environment where learning is fuelled with creativity and love.</p>
+                <p>Professional development is essential for teachers to remain relevant in a constantly changing world. They must continuously update their teaching methods, familiarize themselves with new technology and adapt to the changing needs of students.</p>
+                <p>Good teachers also focus on developing more than just academic skills. They shape students' character, equip them with good personality traits such as confidence, high emotional intelligence and ethical values. Supporting teachers with quality training, higher salaries and fair opportunities ensures that they can deliver the highest quality education to their students.</p>
+                <hr>
+                <h3 id="quality">The Impact of Education on Improving the Quality of Life</h3>
+                <img src="../Coursework/assets/content1_quality.jpg" alt="A picture of a family happily posing outside their home" class="image" style="float:inline-end;">
+                <p>Education is one of the most effective ways in bridging economic inequalities. Individuals who receive quality education are more likely to experience higher living standards and obtain more job opportunities. This allows them to support their families and support the economic growth of industries.</p>
+                <p>In addition to improving economic standards, education also supports better health and physical well-being. Educated individuals are likely to make informed decisions about their healthcare, nutrition and hygiene. As a result, communities with higher education levels often experience lower rates of disease and improved life expectancy.</p>
+                <p>Education also empowers individuals to break cycles of poverty that may have existed for generations. When parents receive education, they prioritize schooling for their children, creating a positive cycle of development and opportunity.</p>
+                <hr>
+                <h3 id="lifelong">Lifelong Learning and Personal Development</h3>
+                <img src="../Coursework/assets/content1_lifelong.jpg" alt="A group of elderly people at a library" class="image" style="float:inline-start;">
+                <p>Education should not conclude when individuals graduate from school or university. In an ever-changing global climate, individuals must continue learning throughout their lives in order to adapt to new technologies, career paths and social changes.</p>
+                <p>Lifelong learning encourages individuals to continuously develop their knowledge and skills. This may include attending seminars, pursuing professional training, scouring educational materials or taking online courses.</p>
+                <p>A culture of lifelong learning benefits both individuals and societies. It helps people remain competitive in the workforce, encourages innovation and supports personal growth. Individuals who value learning are more likely to explore new ideas and devise creative solutions to global dilemmas.</p>
+                <hr>
+                <h3 id="strong">Building Strong Education Systems</h3>
+                <img src="../Coursework/assets/content1_strong.jpg" alt="A modern university facing a reflecting road" class="image" style="float:inline-end;">
+                <p>Creating a strong education system requires immense collaboration between governments, educators, communities and international organizations. Investments in educational infrastructure, teacher training and learning resources are of paramount importance in this cause.</p>
+                <p>Education policies should focus on inclusivity, equity and continuous improvement. Educational institutions must provide safe and supportive learning environments where students are respected and encouraged to flourish.</p>
+                <p>Community involvement also plays a key role in shaping education systems. Parents, local leaders and local organizations can support institutions by promoting the importance of education and encouraging students to continue learning.</p>
+                <hr>
+                <h3 id="conclusion">Conclusion</h3>
+                <img src="../Coursework/assets/content1_conclusion.jpg" alt="A child in a suit typing on a laptop" class="image" style="float:inline-start;">
+                <p>Quality education is the core foundation of sustainable development and social progress. It empowers individuals with the knowledge, skills and drive to create better lives for themselves and for their communities.</p>
+                <p>By ensuring equal access to education, supporting teachers, embracing inclusivity and promoting lifelong learning, societies can create stronger and more resilient education systems. Investing in quality education is not only an investment in individuals but also in the future of humanity.</p>
+                <p>A world where every person has access to quality education is a world filled with opportunity, innovation, and hope for generations to come.</p>
             </section>
         </div>
+    </div>
         <!--Add content here-->
     </main>
+    <a href="#" class="top">Back to Top</a>
     <footer>
         <nav>
             <ul>
